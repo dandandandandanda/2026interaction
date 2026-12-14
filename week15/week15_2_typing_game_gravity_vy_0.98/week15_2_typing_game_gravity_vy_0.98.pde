@@ -1,0 +1,14 @@
+//week15_2_typing_game_gravity_vy_0.98
+//from week15_1_typing_game_fruit_vx_vy
+void setup(){
+  size(600, 500);
+}
+float fruitX = 100, fruitY = 400, vx = 1, vy = -1;
+void draw(){
+  background(0);
+  fill(#FC1414);
+  fruitX += vx;
+  fruitY += vy;
+  vy += 0.95;//gra
+  ellipse(fruitX, fruitY, 60, 60);
+}
